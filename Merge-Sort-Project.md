@@ -12,6 +12,6 @@
 
 [8,11,12,16,21,22]
 
-Worst case: O(n*logn)
-Average case: O(n*logn)
-Best case: O(n*logn)
+Worst case: O(nlogn)
+Average case: O(nlogn)
+Best case: O(nlogn)
